@@ -1,4 +1,4 @@
-## Updated on 2026.12.02
+## Updated on 2026.12.03
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -104,19 +104,39 @@
 |**2016-12-24**|**Practical Tera-scale Walsh-Hadamard Transform**|Yi Lu et.al.|[1607.01039](http://arxiv.org/abs/1607.01039)|null|
 |**2007-03-14**|**Wavelets on Irregular Grids with Arbitrary Dilation Matrices, and Frames Atoms for L^2(R^d)**|Akram Aldroubi et.al.|[math/0703438](http://arxiv.org/abs/math/0703438)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
 ## video-to-audio Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation**|Suah Choi et.al.|[2609.06991](http://arxiv.org/abs/2609.06991)|null|
+|**2026-12-02**|**InteracVid: Building a Real Interactive Audio-Visual Response Dataset from Live-Chat Videos**|Chi Zhang et.al.|[2608.01157](http://arxiv.org/abs/2608.01157)|null|
+|**2026-12-02**|**SparkStreamer: A unified acceleration framework for streaming audio-visual generation**|Yuxi Liu et.al.|[2612.04263](http://arxiv.org/abs/2612.04263)|null|
+|**2026-12-02**|**VoxPivot: Interference-Aware Camera Selection for Target Speech Extraction**|Haoyang Wu et.al.|[2612.04187](http://arxiv.org/abs/2612.04187)|null|
+|**2026-12-01**|**MM-LeJEPA: Correlated Gaussian Regularization for Multimodal Joint-Embedding Predictive Architectures**|Haowen Bai et.al.|[2610.24681](http://arxiv.org/abs/2610.24681)|null|
+|**2026-12-01**|**HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation**|Yifan Li et.al.|[2612.02732](http://arxiv.org/abs/2612.02732)|null|
+|**2026-12-01**|**Minimum-Sufficient Decoding for Hallucination Mitigation in Audio-Visual LLMs**|Fuyao Zhang et.al.|[2612.02269](http://arxiv.org/abs/2612.02269)|null|
+|**2026-12-01**|**Exploiting Cross-Modal Coherence Shortcuts: Adversarial Attacks on Audio-Visual Deepfake Detection**|Jiawei Liang et.al.|[2612.01865](http://arxiv.org/abs/2612.01865)|null|
+|**2026-12-01**|**AV-Sim: a fully customizable Audio-Visual Simulator**|Alberto Dionigi et.al.|[2612.01479](http://arxiv.org/abs/2612.01479)|null|
+|**2026-12-01**|**EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants**|Chaeyoung Jung et.al.|[2612.01461](http://arxiv.org/abs/2612.01461)|null|
+|**2026-12-01**|**BioAVNav: Emulating Biological Multisensory Integration in a Hierarchical Framework for Audio-Visual Navigation**|Hanyu Liu et.al.|[2612.01439](http://arxiv.org/abs/2612.01439)|null|
+|**2026-12-01**|**DIAL: Diffusion Post-Training for Inference-Time Adjustable Alignment by Reward Importance and Strength**|Masato Ishii et.al.|[2612.01075](http://arxiv.org/abs/2612.01075)|null|
+|**2026-11-30**|**SSNAPS: Audio-Visual Separation of Speech and Background Noise with Diffusion Inverse Sampling**|Yochai Yemini et.al.|[2602.01394](http://arxiv.org/abs/2602.01394)|null|
+|**2026-11-30**|**LFM3 Technical Report**|Mayank Agarwal et.al.|[2612.00514](http://arxiv.org/abs/2612.00514)|null|
+|**2026-11-30**|**GRAVITY: Physically Grounded Audio-Visual Object Removal**|Zijun Cui et.al.|[2612.00215](http://arxiv.org/abs/2612.00215)|null|
+|**2026-11-30**|**Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple**|Yujia Hu et.al.|[2611.41728](http://arxiv.org/abs/2611.41728)|null|
+|**2026-11-30**|**AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing**|Zhenghan Chen et.al.|[2611.41298](http://arxiv.org/abs/2611.41298)|null|
+|**2026-11-30**|**V2SA-Bench: A Source-Aware Benchmark for Video-to-Spatial Audio Generation**|Saksham Singh Kushwaha et.al.|[2611.40630](http://arxiv.org/abs/2611.40630)|null|
+|**2026-11-30**|**EcoVid: Efficient Code to Video with a Token-Saving and Geometry-Aware Agent Harness**|Zexuan Yan et.al.|[2611.40472](http://arxiv.org/abs/2611.40472)|null|
+|**2026-11-29**|**CineAGI: Character-Consistent Movie Creation through LLM-Orchestrated Multi-Modal Generation and Cross-Scene Integration**|Tianyidan Xie et.al.|[2604.23579](http://arxiv.org/abs/2604.23579)|null|
+|**2026-11-29**|**Omni-modal Compression can be Surprisingly Simple**|Zhiyuan Liang et.al.|[2611.39519](http://arxiv.org/abs/2611.39519)|null|
 |**2026-11-27**|**SyncRA: Learning Temporal Correspondence in Omni-Modal Models**|Zelong Xu et.al.|[2609.34363](http://arxiv.org/abs/2609.34363)|null|
 |**2026-11-27**|**BEARING: Who Is Talking to Whom? Grounding Acoustic Direction in Vision for Online Multi-Party Conversation**|Nader Lobandi et.al.|[2611.31735](http://arxiv.org/abs/2611.31735)|null|
 |**2026-11-27**|**Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intuitive Physics**|Angel Villar-Corrales et.al.|[2611.37579](http://arxiv.org/abs/2611.37579)|null|
 |**2026-11-27**|**How Audio-Visual LLMs Build Their Words: Tracing Generated-Token Logits across Modalities**|Lucia Cascone et.al.|[2611.37569](http://arxiv.org/abs/2611.37569)|null|
 |**2026-11-27**|**Multi-Resolution Parallel Scaling for Video Question Answering at TREC 2026**|Andreas Goulas et.al.|[2611.37299](http://arxiv.org/abs/2611.37299)|null|
 |**2026-11-27**|**Self-Supervised On-Policy Distillation for Omni-Modal Video Captioning**|Zinuo Li et.al.|[2611.36990](http://arxiv.org/abs/2611.36990)|null|
-|**2026-11-26**|**SSNAPS: Audio-Visual Separation of Speech and Background Noise with Diffusion Inverse Sampling**|Yochai Yemini et.al.|[2602.01394](http://arxiv.org/abs/2602.01394)|null|
 |**2026-11-26**|**GenAV-1.5M: Scaling In-the-Wild Audio-Visual Data for Generation**|Saksham Singh Kushwaha et.al.|[2611.36699](http://arxiv.org/abs/2611.36699)|null|
 |**2026-11-25**|**LAION-BVD: A 13-Million-Hour Open Video Dataset for Multimodal Pre-training**|Andreas Hochlehnert et.al.|[2608.24845](http://arxiv.org/abs/2608.24845)|null|
 |**2026-11-25**|**SynAVID: A Synthetic Audio-Visual Immersive Dataset of Dynamic Scenes**|Jun Xu et.al.|[2611.32311](http://arxiv.org/abs/2611.32311)|null|
@@ -142,6 +162,7 @@
 |**2026-11-23**|**MuseBench: Benchmarking Intent-Level Audiovisual Arts Understanding in MLLMs**|Yuxuan Fan et.al.|[2606.30026](http://arxiv.org/abs/2606.30026)|null|
 |**2026-11-22**|**S1Arena-MM: Which Multimodal Decisions Can Be Left to System 1?**|Lang Lin et.al.|[2611.29773](http://arxiv.org/abs/2611.29773)|null|
 |**2026-11-22**|**Who Plays What: Same-Instrument Music Separation from Video**|Abhinaba Roy et.al.|[2611.29411](http://arxiv.org/abs/2611.29411)|null|
+|**2026-11-22**|**Taomate-F1: Trajectory-Aware Streaming Audio-Visual Generation from First and Last Frames**|Chenwei Zhang et.al.|[2611.38003](http://arxiv.org/abs/2611.38003)|null|
 |**2026-11-20**|**Mega-MMDF and DeepfakeBench-MM: Benchmarking Multimodal Deepfake Detection Across Diverse Forgery Pipelines**|Kangran Zhao et.al.|[2510.22622](http://arxiv.org/abs/2510.22622)|null|
 |**2026-11-20**|**AV-FLARE: Feature-Level Reliability Estimation for Multimodal Emotion Recognition**|Ines Jemmali et.al.|[2611.28327](http://arxiv.org/abs/2611.28327)|null|
 |**2026-11-19**|**WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding**|Changli Tang et.al.|[2611.26409](http://arxiv.org/abs/2611.26409)|null|
@@ -237,7 +258,6 @@
 |**2026-10-18**|**CASE: Complementary Articulation-Aware Speech Encoder to Enhance Speech-Driven 3D Facial Animation**|Jaehong Myung et.al.|[2610.25342](http://arxiv.org/abs/2610.25342)|null|
 |**2026-10-18**|**Shared-Private Cross-Modal Discrepancy Learning for Imbalanced Multi-Source Audio-Visual Deepfake Detection**|Qiwu Wen et.al.|[2610.25301](http://arxiv.org/abs/2610.25301)|null|
 |**2026-10-18**|**VoxDub: A Bilingual Lip-Synchronized Audio-Visual Dataset for Automatic Video Dubbing**|Kaidi Wang et.al.|[2610.25259](http://arxiv.org/abs/2610.25259)|null|
-|**2026-10-17**|**MM-LeJEPA: Correlated Gaussian Regularization for Multimodal Joint-Embedding Predictive Architectures**|Haowen Bai et.al.|[2610.24681](http://arxiv.org/abs/2610.24681)|null|
 |**2026-10-16**|**Vorch-Human: Unified Multi-Task Human-Centric Generation via Long-Horizon Continuation**|Yang Ding et.al.|[2609.26117](http://arxiv.org/abs/2609.26117)|null|
 |**2026-10-16**|**Vorch-Streamer: Extending Human Audio-Visual Generation to Real-Time Long-Form Streaming**|Menglin Han et.al.|[2608.05663](http://arxiv.org/abs/2608.05663)|null|
 |**2026-10-16**|**RDSE: Real-Time Directional Speech Enhancement Framework for Dual-Mic Commodity Smartphones**|Chinmay Deo et.al.|[2610.12476](http://arxiv.org/abs/2610.12476)|null|
@@ -384,7 +404,6 @@
 |**2026-09-08**|**Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models**|Bella Godiva et.al.|[2609.08390](http://arxiv.org/abs/2609.08390)|null|
 |**2026-09-08**|**DramaAgent: Agentic Storytelling Video Generation**|Ting Huang et.al.|[2610.00097](http://arxiv.org/abs/2610.00097)|null|
 |**2026-09-07**|**AdoDAS: A Privacy-Preserving Multimodal Challenge for Adolescent Depression, Anxiety, and Stress Assessment**|Zhaojie Luo et.al.|[2609.07038](http://arxiv.org/abs/2609.07038)|null|
-|**2026-09-07**|**AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation**|Suah Choi et.al.|[2609.06991](http://arxiv.org/abs/2609.06991)|null|
 |**2026-09-06**|**When Speech Meets Lips: Interpretable Audio-Visual Synchronization for L2 Pronunciation Assessment**|Bowen Yu et.al.|[2609.06788](http://arxiv.org/abs/2609.06788)|null|
 |**2026-09-04**|**NYUAD at ImageEval Shared Tasks: A Multimodal LLM for Audio-Visual Question Answering and Hallucination Detection in English and Modern Standard Arabic**|Nouar AlDahoul et.al.|[2611.18610](http://arxiv.org/abs/2611.18610)|null|
 |**2026-09-01**|**From Visual Cues to Spoken Narration: Rethinking Audio Description**|Akshita Gupta et.al.|[2609.01725](http://arxiv.org/abs/2609.01725)|null|
@@ -468,7 +487,6 @@
 |**2026-08-04**|**Geometric Cross-Modal Token Selection for Latency-Constrained Multimodal Token Communication**|Joohyuk Park et.al.|[2608.03141](http://arxiv.org/abs/2608.03141)|null|
 |**2026-08-04**|**Audio-Visual World Models: Learning Physically Grounded Multisensory Dynamics**|Jiahua Wang et.al.|[2512.00883](http://arxiv.org/abs/2512.00883)|null|
 |**2026-08-03**|**Proxy Avatar Meets Low-Rank Caching: Real-Time One-Shot Emotion-Controllable Portrait Animation**|Haijie Yang et.al.|[2608.01978](http://arxiv.org/abs/2608.01978)|null|
-|**2026-08-02**|**InteracVid: Building a Real Interactive Audio-Visual Response Dataset from Live-Chat Videos**|Chi Zhang et.al.|[2608.01157](http://arxiv.org/abs/2608.01157)|null|
 |**2026-08-01**|**Blind Source Separation Can Distort Behavior and Connectivity Analyses of Calcium Transients**|Adedayo S. A et.al.|[2608.00655](http://arxiv.org/abs/2608.00655)|null|
 |**2026-07-31**|**DoubleHelix: Structured Cross-Modal Fusion for Audio-Visual Speech Recognition with LLMs**|Ziwei Cheng et.al.|[2607.29112](http://arxiv.org/abs/2607.29112)|null|
 |**2026-07-29**|**Ripple: Real-Time Streaming Audio-Video Generation With Cross-Modal Recurrent Memory**|Yanbo Ding et.al.|[2607.26818](http://arxiv.org/abs/2607.26818)|null|
@@ -682,7 +700,6 @@
 |**2026-04-26**|**AMAVA: Adaptive Motion-Aware Video-to-Audio Framework for Visually-Impaired Assistance**|Benjamin Klein et.al.|[2604.23909](http://arxiv.org/abs/2604.23909)|null|
 |**2026-04-26**|**Exploring Audio Hallucination in Egocentric Video Understanding**|Ashish Seth et.al.|[2604.23860](http://arxiv.org/abs/2604.23860)|null|
 |**2026-04-26**|**Hallo-Live: Real-Time Streaming Joint Audio-Video Avatar Generation with Asynchronous Dual-Stream and Human-Centric Preference Distillation**|Chunyu Li et.al.|[2604.23632](http://arxiv.org/abs/2604.23632)|null|
-|**2026-04-26**|**CineAGI: Character-Consistent Movie Creation through LLM-Orchestrated Multi-Modal Generation and Cross-Scene Integration**|Tianyidan Xie et.al.|[2604.23579](http://arxiv.org/abs/2604.23579)|null|
 |**2026-04-23**|**Misinformation Span Detection in Videos via Audio Transcripts**|Breno Matos et.al.|[2604.21767](http://arxiv.org/abs/2604.21767)|null|
 |**2026-04-22**|**A Synchronized Audio-Visual Multi-View Capture System**|Xiangwei Shi et.al.|[2603.23089](http://arxiv.org/abs/2603.23089)|null|
 |**2026-04-21**|**Qwen3.5-Omni Technical Report**|Qwen Team et.al.|[2604.15804](http://arxiv.org/abs/2604.15804)|null|
@@ -2275,5 +2292,5 @@
 |**2022-03-31**|**Audio-Visual Speech Codecs: Rethinking Audio-Visual Speech Enhancement by Re-Synthesis**|Karren Yang et.al.|[2203.17263](http://arxiv.org/abs/2203.17263)|null|
 |**2022-03-30**|**The Sound of Bounding-Boxes**|Takashi Oya et.al.|[2203.15991](http://arxiv.org/abs/2203.15991)|null|
 
-<p align=right>(<a href=#updated-on-20261202>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
 
