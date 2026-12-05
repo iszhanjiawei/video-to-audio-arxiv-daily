@@ -1,4 +1,4 @@
-## Updated on 2026.12.04
+## Updated on 2026.12.05
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,6 +15,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming**|Jintao Zhang et.al.|[2612.05429](http://arxiv.org/abs/2612.05429)|null|
 |**2026-11-26**|**Dynin-Omni: Omnimodal Unified Large Diffusion Language Model**|Jaeik Kim et.al.|[2604.00007](http://arxiv.org/abs/2604.00007)|null|
 |**2026-11-03**|**Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems**|Pengfei Zhou et.al.|[2611.05275](http://arxiv.org/abs/2611.05275)|null|
 |**2026-10-16**|**A Multimodal Framework for Measuring Creator Communication on Short-Form Video**|Julie R. Ancis et.al.|[2610.33043](http://arxiv.org/abs/2610.33043)|null|
@@ -104,12 +105,13 @@
 |**2016-12-24**|**Practical Tera-scale Walsh-Hadamard Transform**|Yi Lu et.al.|[1607.01039](http://arxiv.org/abs/1607.01039)|null|
 |**2007-03-14**|**Wavelets on Irregular Grids with Arbitrary Dilation Matrices, and Frames Atoms for L^2(R^d)**|Akram Aldroubi et.al.|[math/0703438](http://arxiv.org/abs/math/0703438)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
 ## video-to-audio Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars**|Guangyuan Li et.al.|[2612.05000](http://arxiv.org/abs/2612.05000)|null|
 |**2026-12-02**|**AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation**|Suah Choi et.al.|[2609.06991](http://arxiv.org/abs/2609.06991)|null|
 |**2026-12-02**|**InteracVid: Building a Real Interactive Audio-Visual Response Dataset from Live-Chat Videos**|Chi Zhang et.al.|[2608.01157](http://arxiv.org/abs/2608.01157)|null|
 |**2026-12-02**|**SparkStreamer: A unified acceleration framework for streaming audio-visual generation**|Yuxi Liu et.al.|[2612.04263](http://arxiv.org/abs/2612.04263)|null|
@@ -2292,5 +2294,5 @@
 |**2022-03-31**|**Audio-Visual Speech Codecs: Rethinking Audio-Visual Speech Enhancement by Re-Synthesis**|Karren Yang et.al.|[2203.17263](http://arxiv.org/abs/2203.17263)|null|
 |**2022-03-30**|**The Sound of Bounding-Boxes**|Takashi Oya et.al.|[2203.15991](http://arxiv.org/abs/2203.15991)|null|
 
-<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261205>back to top</a>)</p>
 
