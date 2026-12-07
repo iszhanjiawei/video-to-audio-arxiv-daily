@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -105,12 +105,14 @@
 |**2016-12-24**|**Practical Tera-scale Walsh-Hadamard Transform**|Yi Lu et.al.|[1607.01039](http://arxiv.org/abs/1607.01039)|null|
 |**2007-03-14**|**Wavelets on Irregular Grids with Arbitrary Dilation Matrices, and Frames Atoms for L^2(R^d)**|Akram Aldroubi et.al.|[math/0703438](http://arxiv.org/abs/math/0703438)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
 ## video-to-audio Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**DYNAMITE: An Audio-Driven Talking Head Dataset with Natural Head Pose and Gaze**|Xiangwei Shi et.al.|[2612.07516](http://arxiv.org/abs/2612.07516)|null|
+|**2026-12-03**|**File Size as a Potential Dataset Bias in Audio-Visual Deepfake Data**|Marcella Astrid et.al.|[2611.32979](http://arxiv.org/abs/2611.32979)|null|
 |**2026-12-03**|**EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars**|Guangyuan Li et.al.|[2612.05000](http://arxiv.org/abs/2612.05000)|null|
 |**2026-12-02**|**AV-SafetyBench: A Safety Benchmark for Text-to-Audio-Video Generation**|Suah Choi et.al.|[2609.06991](http://arxiv.org/abs/2609.06991)|null|
 |**2026-12-02**|**InteracVid: Building a Real Interactive Audio-Visual Response Dataset from Live-Chat Videos**|Chi Zhang et.al.|[2608.01157](http://arxiv.org/abs/2608.01157)|null|
@@ -148,7 +150,6 @@
 |**2026-11-24**|**MMEB-V3: Measuring the Performance Gaps of Omni-Modality Embedding Models**|Haohang Huang et.al.|[2604.23321](http://arxiv.org/abs/2604.23321)|null|
 |**2026-11-24**|**One Take, Many Cameras: Audio-Grounded Shot Synthesis for Dialogue Re-Cinematography**|Anthony Chen et.al.|[2611.33147](http://arxiv.org/abs/2611.33147)|null|
 |**2026-11-24**|**Read My Lips: Context-aware Lip Reading Using Language and Audio-Visual Models**|Amir Razlighi et.al.|[2611.33117](http://arxiv.org/abs/2611.33117)|null|
-|**2026-11-24**|**File Size as a Potential Dataset Bias in Audio-Visual Deepfake Data**|Marcella Astrid et.al.|[2611.32979](http://arxiv.org/abs/2611.32979)|null|
 |**2026-11-24**|**Sol $^{3}$ : Accelerating Video Diffusion for Free via Hierarchical Sparse Attention Routing**|Guoxin Fan et.al.|[2611.32562](http://arxiv.org/abs/2611.32562)|null|
 |**2026-11-24**|**VividAudio: Multi-Event Reference-Conditioned Video-to-Audio Generation**|You Li et.al.|[2611.32458](http://arxiv.org/abs/2611.32458)|null|
 |**2026-11-24**|**Not All Pairs Align: Caption-Guided Audio-Visual Contrastive Learning**|Omar Emara et.al.|[2611.32399](http://arxiv.org/abs/2611.32399)|null|
@@ -2294,5 +2295,5 @@
 |**2022-03-31**|**Audio-Visual Speech Codecs: Rethinking Audio-Visual Speech Enhancement by Re-Synthesis**|Karren Yang et.al.|[2203.17263](http://arxiv.org/abs/2203.17263)|null|
 |**2022-03-30**|**The Sound of Bounding-Boxes**|Takashi Oya et.al.|[2203.15991](http://arxiv.org/abs/2203.15991)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261207>back to top</a>)</p>
 
