@@ -1,4 +1,4 @@
-## Updated on 2026.12.10
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -15,7 +15,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-07**|**Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming**|Jintao Zhang et.al.|[2612.05429](http://arxiv.org/abs/2612.05429)|null|
+|**2026-12-09**|**Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming**|Jintao Zhang et.al.|[2612.05429](http://arxiv.org/abs/2612.05429)|null|
+|**2026-12-09**|**Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters**|Haoran Wu et.al.|[2612.15798](http://arxiv.org/abs/2612.15798)|null|
 |**2026-11-26**|**Dynin-Omni: Omnimodal Unified Large Diffusion Language Model**|Jaeik Kim et.al.|[2604.00007](http://arxiv.org/abs/2604.00007)|null|
 |**2026-11-03**|**Route Anything: A Study of Model and Policy Routing for General-Purpose AI Systems**|Pengfei Zhou et.al.|[2611.05275](http://arxiv.org/abs/2611.05275)|null|
 |**2026-10-16**|**A Multimodal Framework for Measuring Creator Communication on Short-Form Video**|Julie R. Ancis et.al.|[2610.33043](http://arxiv.org/abs/2610.33043)|null|
@@ -105,13 +106,19 @@
 |**2016-12-24**|**Practical Tera-scale Walsh-Hadamard Transform**|Yi Lu et.al.|[1607.01039](http://arxiv.org/abs/1607.01039)|null|
 |**2007-03-14**|**Wavelets on Irregular Grids with Arbitrary Dilation Matrices, and Frames Atoms for L^2(R^d)**|Akram Aldroubi et.al.|[math/0703438](http://arxiv.org/abs/math/0703438)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## video-to-audio Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-08**|**Delayed Bidirectional Alignment via Disentangled Audio Semantics for Audio-Visual Segmentation**|Jingqi Tian et.al.|[2512.20117](http://arxiv.org/abs/2512.20117)|null|
+|**2026-12-10**|**SoundingBoxes: What, When, and Where Sounds Occur in Videos**|Mengyu Yang et.al.|[2612.17343](http://arxiv.org/abs/2612.17343)|null|
+|**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[2612.16135](http://arxiv.org/abs/2612.16135)|null|
+|**2026-12-10**|**Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries**|Tharindu Fernando et.al.|[2612.14314](http://arxiv.org/abs/2612.14314)|null|
+|**2026-12-09**|**Delayed Bidirectional Alignment via Disentangled Audio Semantics for Audio-Visual Segmentation**|Jingqi Tian et.al.|[2512.20117](http://arxiv.org/abs/2512.20117)|null|
+|**2026-12-09**|**FortisAVQA and MAVEN: a Benchmark Dataset and Debiasing Framework for Robust Multimodal Reasoning**|Jie Ma et.al.|[2504.00487](http://arxiv.org/abs/2504.00487)|null|
+|**2026-12-09**|**WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales**|Junjie Zhou et.al.|[2612.15097](http://arxiv.org/abs/2612.15097)|null|
+|**2026-12-09**|**DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks**|Aryan Vijay Bhosale et.al.|[2612.14354](http://arxiv.org/abs/2612.14354)|null|
 |**2026-12-08**|**UltraDub: Towards Authentic Dubbing by Unifying Visually-Steered Flow Learning and Trajectory Guidance**|Gaoxiang Cong et.al.|[2610.05932](http://arxiv.org/abs/2610.05932)|null|
 |**2026-12-08**|**Sound tracks of government-released videos of unidentified anomalous phenomena reveal how the videos were recorded, copied, and processed**|Jacob Haqq-Misra et.al.|[2612.13663](http://arxiv.org/abs/2612.13663)|null|
 |**2026-12-08**|**Beyond Intelligibility: Minute-Long Lip-to-Speech**|Hayata Yuasa et.al.|[2612.12748](http://arxiv.org/abs/2612.12748)|null|
@@ -1371,7 +1378,6 @@
 |**2025-04-03**|**Evolving from Single-modal to Multi-modal Facial Deepfake Detection: Progress and Challenges**|Ping Liu et.al.|[2406.06965](http://arxiv.org/abs/2406.06965)|null|
 |**2025-04-02**|**Aligned Better, Listen Better for Audio-Visual Large Language Models**|Yuxin Guo et.al.|[2504.02061](http://arxiv.org/abs/2504.02061)|null|
 |**2025-04-02**|**Detecting Lip-Syncing Deepfakes: Vision Temporal Transformer for Analyzing Mouth Inconsistencies**|Soumyya Kanti Datta et.al.|[2504.01470](http://arxiv.org/abs/2504.01470)|null|
-|**2025-04-02**|**FortisAVQA and MAVEN: a Benchmark Dataset and Debiasing Framework for Robust Multimodal Reasoning**|Jie Ma et.al.|[2504.00487](http://arxiv.org/abs/2504.00487)|null|
 |**2025-04-02**|**EmoHead: Emotional Talking Head via Manipulating Semantic Expression Parameters**|Xuli Shen et.al.|[2503.19416](http://arxiv.org/abs/2503.19416)|null|
 |**2025-04-02**|**SAV-SE: Scene-aware Audio-Visual Speech Enhancement with Selective State Space Model**|Xinyuan Qian et.al.|[2411.07751](http://arxiv.org/abs/2411.07751)|null|
 |**2025-04-01**|**$C^2$ AV-TSE: Context and Confidence-aware Audio Visual Target Speaker Extraction**|Wenxuan Wu et.al.|[2504.00750](http://arxiv.org/abs/2504.00750)|null|
@@ -2317,5 +2323,5 @@
 |**2022-03-31**|**Audio-Visual Speech Codecs: Rethinking Audio-Visual Speech Enhancement by Re-Synthesis**|Karren Yang et.al.|[2203.17263](http://arxiv.org/abs/2203.17263)|null|
 |**2022-03-30**|**The Sound of Bounding-Boxes**|Takashi Oya et.al.|[2203.15991](http://arxiv.org/abs/2203.15991)|null|
 
-<p align=right>(<a href=#updated-on-20261210>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
