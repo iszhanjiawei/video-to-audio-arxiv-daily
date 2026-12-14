@@ -1,4 +1,4 @@
-## Updated on 2026.12.13
+## Updated on 2026.12.14
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -106,7 +106,7 @@
 |**2016-12-24**|**Practical Tera-scale Walsh-Hadamard Transform**|Yi Lu et.al.|[1607.01039](http://arxiv.org/abs/1607.01039)|null|
 |**2007-03-14**|**Wavelets on Irregular Grids with Arbitrary Dilation Matrices, and Frames Atoms for L^2(R^d)**|Akram Aldroubi et.al.|[math/0703438](http://arxiv.org/abs/math/0703438)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
 ## video-to-audio Papers
 
@@ -115,6 +115,7 @@
 |**2026-12-10**|**SoundingBoxes: What, When, and Where Sounds Occur in Videos**|Mengyu Yang et.al.|[2612.17343](http://arxiv.org/abs/2612.17343)|null|
 |**2026-12-10**|**AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model**|Sichen Zhu et.al.|[2612.16135](http://arxiv.org/abs/2612.16135)|null|
 |**2026-12-10**|**Beyond Detection: Unified Memory-Guided Forensics for Localising, Attributing, and Discovering Audio-Visual Forgeries**|Tharindu Fernando et.al.|[2612.14314](http://arxiv.org/abs/2612.14314)|null|
+|**2026-12-10**|**StemCue: Editor-Controlled Video-to-Audio Generation with Per-Stem Timelines for Film Post-Production**|Jiu Feng et.al.|[2612.17710](http://arxiv.org/abs/2612.17710)|null|
 |**2026-12-09**|**Delayed Bidirectional Alignment via Disentangled Audio Semantics for Audio-Visual Segmentation**|Jingqi Tian et.al.|[2512.20117](http://arxiv.org/abs/2512.20117)|null|
 |**2026-12-09**|**FortisAVQA and MAVEN: a Benchmark Dataset and Debiasing Framework for Robust Multimodal Reasoning**|Jie Ma et.al.|[2504.00487](http://arxiv.org/abs/2504.00487)|null|
 |**2026-12-09**|**WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales**|Junjie Zhou et.al.|[2612.15097](http://arxiv.org/abs/2612.15097)|null|
@@ -435,6 +436,7 @@
 |**2026-09-09**|**Candor-LR: A Dyadic Conversational Dataset for Audio-Visual Speech Recognition**|Rishabh Jain et.al.|[2609.10394](http://arxiv.org/abs/2609.10394)|null|
 |**2026-09-09**|**PRISM-Bench: An Audio-Centric Diagnostic Benchmark for Text-to-Audio-Video Generation**|Yuchen Sun et.al.|[2609.04867](http://arxiv.org/abs/2609.04867)|null|
 |**2026-09-09**|**A Composable Evaluation System for Reproducible Omni-Modal Foundation Model Evaluation**|Hodong Lee et.al.|[2609.01315](http://arxiv.org/abs/2609.01315)|null|
+|**2026-09-09**|**Autism-Oriented Emotion Coaching via Drift-Aware User-Conditional Conformal Risk Control**|Rakib Hossain et.al.|[2612.17360](http://arxiv.org/abs/2612.17360)|null|
 |**2026-09-08**|**OmniEye: Efficient Multimodal Forensic Video Intelligence for Law-Enforcement Body-Worn Cameras**|Mamadou K. Keita et.al.|[2609.09460](http://arxiv.org/abs/2609.09460)|null|
 |**2026-09-08**|**PAPR-Aware Multimodal Token Transmission in MLLM-Based Multiuser Networks**|Molka Trabelsi et.al.|[2609.08464](http://arxiv.org/abs/2609.08464)|null|
 |**2026-09-08**|**Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models**|Bella Godiva et.al.|[2609.08390](http://arxiv.org/abs/2609.08390)|null|
@@ -2323,5 +2325,5 @@
 |**2022-03-31**|**Audio-Visual Speech Codecs: Rethinking Audio-Visual Speech Enhancement by Re-Synthesis**|Karren Yang et.al.|[2203.17263](http://arxiv.org/abs/2203.17263)|null|
 |**2022-03-30**|**The Sound of Bounding-Boxes**|Takashi Oya et.al.|[2203.15991](http://arxiv.org/abs/2203.15991)|null|
 
-<p align=right>(<a href=#updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261214>back to top</a>)</p>
 
