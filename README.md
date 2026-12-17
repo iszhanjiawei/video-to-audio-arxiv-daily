@@ -113,7 +113,11 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-15**|**AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue**|Yijing Chen et.al.|[2612.11004](http://arxiv.org/abs/2612.11004)|null|
+|**2026-12-16**|**TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion Models**|Chao Zhou et.al.|[2609.01277](http://arxiv.org/abs/2609.01277)|null|
+|**2026-12-16**|**SoundReactor: Frame-level Streaming Video-to-Audio Generation**|Koichi Saito et.al.|[2510.02110](http://arxiv.org/abs/2510.02110)|null|
+|**2026-12-16**|**AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue**|Yijing Chen et.al.|[2612.11004](http://arxiv.org/abs/2612.11004)|null|
+|**2026-12-16**|**Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment**|Han Hu et.al.|[2612.26562](http://arxiv.org/abs/2612.26562)|null|
+|**2026-12-16**|**Structured Cross-Modal Bottleneck for Robust Active Speaker Detection**|Jisoo Park et.al.|[2612.26002](http://arxiv.org/abs/2612.26002)|null|
 |**2026-12-15**|**FoleyStream: Real-Time Streaming Audio Generation for Long Videos**|Mengmeng Ge et.al.|[2612.12604](http://arxiv.org/abs/2612.12604)|null|
 |**2026-12-15**|**Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation**|Haojie Hu et.al.|[2612.19935](http://arxiv.org/abs/2612.19935)|null|
 |**2026-12-15**|**FAVOR: Robust Audio-Visual 4D Face Reconstruction Under Occlusion**|Angeliki Tsinouka et.al.|[2612.24746](http://arxiv.org/abs/2612.24746)|null|
@@ -459,7 +463,6 @@
 |**2026-09-06**|**When Speech Meets Lips: Interpretable Audio-Visual Synchronization for L2 Pronunciation Assessment**|Bowen Yu et.al.|[2609.06788](http://arxiv.org/abs/2609.06788)|null|
 |**2026-09-04**|**NYUAD at ImageEval Shared Tasks: A Multimodal LLM for Audio-Visual Question Answering and Hallucination Detection in English and Modern Standard Arabic**|Nouar AlDahoul et.al.|[2611.18610](http://arxiv.org/abs/2611.18610)|null|
 |**2026-09-01**|**From Visual Cues to Spoken Narration: Rethinking Audio Description**|Akshita Gupta et.al.|[2609.01725](http://arxiv.org/abs/2609.01725)|null|
-|**2026-09-01**|**TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion Models**|Chao Zhou et.al.|[2609.01277](http://arxiv.org/abs/2609.01277)|null|
 |**2026-09-01**|**Taming Modality Entanglement in Continual Audio-Visual Segmentation**|Yuyang Hong et.al.|[2510.17234](http://arxiv.org/abs/2510.17234)|null|
 |**2026-08-31**|**Distributed Implicit Harm: A Compositional Safety Blind Spot in MLLM-Based Video Moderation**|Ruotong Wang et.al.|[2609.00206](http://arxiv.org/abs/2609.00206)|null|
 |**2026-08-31**|**Multimodal Adaptive Expert Selection with Text Routing and Ordinal Prototype Optimization for Sentiment Analysis**|Xiaode Chen et.al.|[2608.30726](http://arxiv.org/abs/2608.30726)|null|
@@ -1090,7 +1093,6 @@
 |**2025-10-04**|**Leveraging Self-Supervised Audio-Visual Pretrained Models to Improve Vocoded Speech Intelligibility in Cochlear Implant Simulation**|Richard Lee Lai et.al.|[2307.07748](http://arxiv.org/abs/2307.07748)|null|
 |**2025-10-02**|**Input-Aware Sparse Attention for Real-Time Co-Speech Video Generation**|Beijia Lu et.al.|[2510.02617](http://arxiv.org/abs/2510.02617)|null|
 |**2025-10-02**|**Stacked Regression using Off-the-shelf, Stimulus-tuned and Fine-tuned Neural Networks for Predicting fMRI Brain Responses to Movies (Algonauts 2025 Report)**|Robert Scholz et.al.|[2510.06235](http://arxiv.org/abs/2510.06235)|null|
-|**2025-10-02**|**SoundReactor: Frame-level Online Video-to-Audio Generation**|Koichi Saito et.al.|[2510.02110](http://arxiv.org/abs/2510.02110)|null|
 |**2025-10-02**|**Beyond Simple Fusion: Adaptive Gated Fusion for Robust Multimodal Sentiment Analysis**|Han Wu et.al.|[2510.01677](http://arxiv.org/abs/2510.01677)|null|
 |**2025-10-02**|**NeRAF: 3D Scene Infused Neural Radiance and Acoustic Fields**|Amandine Brunetto et.al.|[2405.18213](http://arxiv.org/abs/2405.18213)|null|
 |**2025-10-01**|**Dynamic Pacing for Real-time Satellite Traffic**|Aashish Gottipati et.al.|[2507.09798](http://arxiv.org/abs/2507.09798)|null|
