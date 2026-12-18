@@ -113,6 +113,9 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors**|HaeJun Yoo et.al.|[2612.28992](http://arxiv.org/abs/2612.28992)|null|
+|**2026-12-17**|**Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation**|Yuanpeng He et.al.|[2612.28781](http://arxiv.org/abs/2612.28781)|null|
+|**2026-12-17**|**What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories**|HaeJun Yoo et.al.|[2612.28599](http://arxiv.org/abs/2612.28599)|null|
 |**2026-12-16**|**TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion Models**|Chao Zhou et.al.|[2609.01277](http://arxiv.org/abs/2609.01277)|null|
 |**2026-12-16**|**SoundReactor: Frame-level Streaming Video-to-Audio Generation**|Koichi Saito et.al.|[2510.02110](http://arxiv.org/abs/2510.02110)|null|
 |**2026-12-16**|**AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue**|Yijing Chen et.al.|[2612.11004](http://arxiv.org/abs/2612.11004)|null|
