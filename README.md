@@ -1,4 +1,4 @@
-## Updated on 2026.12.20
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -107,12 +107,16 @@
 |**2016-12-24**|**Practical Tera-scale Walsh-Hadamard Transform**|Yi Lu et.al.|[1607.01039](http://arxiv.org/abs/1607.01039)|null|
 |**2007-03-14**|**Wavelets on Irregular Grids with Arbitrary Dilation Matrices, and Frames Atoms for L^2(R^d)**|Akram Aldroubi et.al.|[math/0703438](http://arxiv.org/abs/math/0703438)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## video-to-audio Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**AViS-Mamba: Adaptive Visual Steering of Audio State-Space Dynamics for Violence Detection**|Damith Chamalke Senadeera et.al.|[2604.03329](http://arxiv.org/abs/2604.03329)|null|
+|**2026-12-18**|**Can You Hear, Localize, and Segment Continually? An Exemplar-Free Continual Learning Benchmark for Audio-Visual Segmentation**|Siddeshwar Raghavan et.al.|[2603.08967](http://arxiv.org/abs/2603.08967)|null|
+|**2026-12-18**|**OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos**|Zhiruo Zhou et.al.|[2612.30684](http://arxiv.org/abs/2612.30684)|null|
+|**2026-12-18**|**D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes**|Kaimin Mao et.al.|[2612.30171](http://arxiv.org/abs/2612.30171)|null|
 |**2026-12-17**|**SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors**|HaeJun Yoo et.al.|[2612.28992](http://arxiv.org/abs/2612.28992)|null|
 |**2026-12-17**|**Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation**|Yuanpeng He et.al.|[2612.28781](http://arxiv.org/abs/2612.28781)|null|
 |**2026-12-17**|**What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories**|HaeJun Yoo et.al.|[2612.28599](http://arxiv.org/abs/2612.28599)|null|
@@ -277,6 +281,7 @@
 |**2026-11-02**|**When Music Needs Meaning: Semantic Communication as a Transformative Enabler for the Musical Metaverse**|Ali Al Housseini et.al.|[2611.03995](http://arxiv.org/abs/2611.03995)|null|
 |**2026-11-01**|**Efficient Agentic Audio-Visual Question Answering through Toolset Pruning and Modality Consolidation**|Yi Wang et.al.|[2610.38960](http://arxiv.org/abs/2610.38960)|null|
 |**2026-10-31**|**Reflex: Fast Robot Policy Serving by Reusing and Correcting Past Actions**|Ziyang Lin et.al.|[2611.00524](http://arxiv.org/abs/2611.00524)|null|
+|**2026-10-31**|**EpiGate: Epistemic Signal Gating via Mutual Cross-Reasoning Graphs for Noisy Embodied Audio-Visual Question Answering**|Xiangyu Kong et.al.|[2612.29480](http://arxiv.org/abs/2612.29480)|null|
 |**2026-10-30**|**Sounding Surgical Instrument Localisation through Audio-Visual Correspondence**|Dominic Behling et.al.|[2610.32816](http://arxiv.org/abs/2610.32816)|null|
 |**2026-10-30**|**AV-QTSS: Class-Query Target Sound Spatialization in Multi-Source 360 $^\circ$ Videos**|Qingyu Luo et.al.|[2610.34401](http://arxiv.org/abs/2610.34401)|null|
 |**2026-10-29**|**SonoWorld4D: From One Video to a 4D Audio-Visual Scene via Diffusion Synchronization**|Derong Jin et.al.|[2610.40640](http://arxiv.org/abs/2610.40640)|null|
@@ -600,7 +605,6 @@
 |**2026-07-07**|**Uncovering Latent Depression Severity for Binary Depression Detection via Advantage-weighting Ranking**|Manning Gao et.al.|[2607.05901](http://arxiv.org/abs/2607.05901)|null|
 |**2026-07-07**|**Omni-RRM: Advancing Omni Reward Modeling via Automatic Rubric-Grounded Preference Synthesis**|Zicheng Kong et.al.|[2602.00846](http://arxiv.org/abs/2602.00846)|null|
 |**2026-07-05**|**EVAS: Efficient Multimodal Temporal Forgery Localization via Audio-Visual Synergy and Steered Boundary Calibration**|Shen Shen et.al.|[2607.04472](http://arxiv.org/abs/2607.04472)|null|
-|**2026-07-05**|**AViS-Mamba: Adaptive Visual Steering of Audio State-Space Dynamics for Violence Detection**|Damith Chamalke Senadeera et.al.|[2604.03329](http://arxiv.org/abs/2604.03329)|null|
 |**2026-07-05**|**Audio-Visual Speech Enhancement: Architectural Design and Deployment Strategies**|Anis Hamadouche et.al.|[2508.08468](http://arxiv.org/abs/2508.08468)|null|
 |**2026-07-04**|**Q-TriM: Question-Guided Tri-Modal Attention for Audio-Visual Question Answering**|SungHun Kim et.al.|[2607.03825](http://arxiv.org/abs/2607.03825)|null|
 |**2026-07-03**|**OmniFocus: Query-Guided Modality-Balanced Token Compression for Omni-Modal Large Language Models**|Shijie Cao et.al.|[2607.03050](http://arxiv.org/abs/2607.03050)|null|
@@ -859,7 +863,6 @@
 |**2026-03-10**|**ID-LoRA: Identity-Driven Audio-Video Personalization with In-Context LoRA**|Aviad Dahan et.al.|[2603.10256](http://arxiv.org/abs/2603.10256)|null|
 |**2026-03-10**|**RA-SSU: Towards Fine-Grained Audio-Visual Learning with Region-Aware Sound Source Understanding**|Muyi Sun et.al.|[2603.09809](http://arxiv.org/abs/2603.09809)|null|
 |**2026-03-10**|**Daily-Omni: Towards Audio-Visual Reasoning with Temporal Alignment across Modalities**|Ziwei Zhou et.al.|[2505.17862](http://arxiv.org/abs/2505.17862)|null|
-|**2026-03-09**|**Can You Hear, Localize, and Segment Continually? An Exemplar-Free Continual Learning Benchmark for Audio-Visual Segmentation**|Siddeshwar Raghavan et.al.|[2603.08967](http://arxiv.org/abs/2603.08967)|null|
 |**2026-03-09**|**X-AVDT: Audio-Visual Cross-Attention for Robust Deepfake Detection**|Youngseo Kim et.al.|[2603.08483](http://arxiv.org/abs/2603.08483)|null|
 |**2026-03-09**|**Foley-Flow: Coordinated Video-to-Audio Generation with Masked Audio-Visual Alignment and Dynamic Conditional Flows**|Shentong Mo et.al.|[2603.08126](http://arxiv.org/abs/2603.08126)|null|
 |**2026-03-09**|**Listening with the Eyes: Benchmarking Egocentric Co-Speech Grounding across Space and Time**|Weijie Zhou et.al.|[2603.07966](http://arxiv.org/abs/2603.07966)|null|
@@ -2344,5 +2347,5 @@
 |**2022-03-31**|**Audio-Visual Speech Codecs: Rethinking Audio-Visual Speech Enhancement by Re-Synthesis**|Karren Yang et.al.|[2203.17263](http://arxiv.org/abs/2203.17263)|null|
 |**2022-03-30**|**The Sound of Bounding-Boxes**|Takashi Oya et.al.|[2203.15991](http://arxiv.org/abs/2203.15991)|null|
 
-<p align=right>(<a href=#updated-on-20261220>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
