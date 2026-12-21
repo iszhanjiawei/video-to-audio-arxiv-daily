@@ -117,6 +117,7 @@
 |**2026-12-18**|**Can You Hear, Localize, and Segment Continually? An Exemplar-Free Continual Learning Benchmark for Audio-Visual Segmentation**|Siddeshwar Raghavan et.al.|[2603.08967](http://arxiv.org/abs/2603.08967)|null|
 |**2026-12-18**|**OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos**|Zhiruo Zhou et.al.|[2612.30684](http://arxiv.org/abs/2612.30684)|null|
 |**2026-12-18**|**D2AVN: Efficient Direction-Decoupled Audio-Visual Navigation in Multi-Source and Reverberant Soundscapes**|Kaimin Mao et.al.|[2612.30171](http://arxiv.org/abs/2612.30171)|null|
+|**2026-12-18**|**jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities**|Florian Hönicke et.al.|[2612.31221](http://arxiv.org/abs/2612.31221)|null|
 |**2026-12-17**|**SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors**|HaeJun Yoo et.al.|[2612.28992](http://arxiv.org/abs/2612.28992)|null|
 |**2026-12-17**|**Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation**|Yuanpeng He et.al.|[2612.28781](http://arxiv.org/abs/2612.28781)|null|
 |**2026-12-17**|**What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories**|HaeJun Yoo et.al.|[2612.28599](http://arxiv.org/abs/2612.28599)|null|
