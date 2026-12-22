@@ -1,4 +1,4 @@
-## Updated on 2026.12.21
+## Updated on 2026.12.22
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -107,12 +107,19 @@
 |**2016-12-24**|**Practical Tera-scale Walsh-Hadamard Transform**|Yi Lu et.al.|[1607.01039](http://arxiv.org/abs/1607.01039)|null|
 |**2007-03-14**|**Wavelets on Irregular Grids with Arbitrary Dilation Matrices, and Frames Atoms for L^2(R^d)**|Akram Aldroubi et.al.|[math/0703438](http://arxiv.org/abs/math/0703438)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
 ## video-to-audio Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**DragAV: Motion-Controllable Joint Audio-Video Generation**|Guangzhao Li et.al.|[2612.34078](http://arxiv.org/abs/2612.34078)|null|
+|**2026-12-21**|**Omni-CoWork: From Collaborative Audio-Visual Discussions to Workspace Edits**|Hongcheng Liu et.al.|[2612.33997](http://arxiv.org/abs/2612.33997)|null|
+|**2026-12-20**|**Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs**|Hugo Malard et.al.|[2612.33695](http://arxiv.org/abs/2612.33695)|null|
+|**2026-12-20**|**DINOv3.AVS: Aligning then Adapting DINOv3 with Modality-Customized Experts for Audio-Visual Segmentation**|Miao Zhang et.al.|[2612.33359](http://arxiv.org/abs/2612.33359)|null|
+|**2026-12-19**|**SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models**|Tianyu Xie et.al.|[2603.16859](http://arxiv.org/abs/2603.16859)|null|
+|**2026-12-19**|**Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation**|Haojie Hu et.al.|[2612.19935](http://arxiv.org/abs/2612.19935)|null|
+|**2026-12-19**|**Learning Transferable Interaction Capabilities in Omni-modal LLMs**|Xingrui Wang et.al.|[2612.31986](http://arxiv.org/abs/2612.31986)|null|
 |**2026-12-18**|**AViS-Mamba: Adaptive Visual Steering of Audio State-Space Dynamics for Violence Detection**|Damith Chamalke Senadeera et.al.|[2604.03329](http://arxiv.org/abs/2604.03329)|null|
 |**2026-12-18**|**Can You Hear, Localize, and Segment Continually? An Exemplar-Free Continual Learning Benchmark for Audio-Visual Segmentation**|Siddeshwar Raghavan et.al.|[2603.08967](http://arxiv.org/abs/2603.08967)|null|
 |**2026-12-18**|**OmniRefill: Reclaiming Audio KV Budgets for Active Visual Refilling in Omni-Modal Videos**|Zhiruo Zhou et.al.|[2612.30684](http://arxiv.org/abs/2612.30684)|null|
@@ -127,7 +134,6 @@
 |**2026-12-16**|**Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment**|Han Hu et.al.|[2612.26562](http://arxiv.org/abs/2612.26562)|null|
 |**2026-12-16**|**Structured Cross-Modal Bottleneck for Robust Active Speaker Detection**|Jisoo Park et.al.|[2612.26002](http://arxiv.org/abs/2612.26002)|null|
 |**2026-12-15**|**FoleyStream: Real-Time Streaming Audio Generation for Long Videos**|Mengmeng Ge et.al.|[2612.12604](http://arxiv.org/abs/2612.12604)|null|
-|**2026-12-15**|**Listening to the Motion: Audio-Conditioned Kinematic Verification for Robust Audio-Visual Segmentation**|Haojie Hu et.al.|[2612.19935](http://arxiv.org/abs/2612.19935)|null|
 |**2026-12-15**|**FAVOR: Robust Audio-Visual 4D Face Reconstruction Under Occlusion**|Angeliki Tsinouka et.al.|[2612.24746](http://arxiv.org/abs/2612.24746)|null|
 |**2026-12-15**|**TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding**|Kaichen Zhang et.al.|[2612.24502](http://arxiv.org/abs/2612.24502)|null|
 |**2026-12-15**|**Align What Matters: Selective Source-Oriented Audio-Visual Alignment for Sound Source Localization**|Wongyu Lee et.al.|[2612.24416](http://arxiv.org/abs/2612.24416)|null|
@@ -436,7 +442,6 @@
 |**2026-09-21**|**OmniFysics-Captioner Technical Report: Grounding Omni-Modal Understanding in the Physical World for Better Captioning**|Kaixiang Qiu et.al.|[2609.31714](http://arxiv.org/abs/2609.31714)|null|
 |**2026-09-20**|**DFD-Lab: A Modular Audio-Visual Deepfake Detection Pipeline**|Jan Rybarczyk et.al.|[2609.23830](http://arxiv.org/abs/2609.23830)|null|
 |**2026-09-20**|**If You Hear It, Help Find It: Orthogonal Knowledge Distillation for Open-Vocabulary Audio-Visual Event Localization**|Yi Xu et.al.|[2609.23376](http://arxiv.org/abs/2609.23376)|null|
-|**2026-09-20**|**SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models**|Tianyu Xie et.al.|[2603.16859](http://arxiv.org/abs/2603.16859)|null|
 |**2026-09-18**|**Omni Demand Understanding: A Benchmark for Contextual User-Intent Inference in Multimodal Interaction**|Qi Chen et.al.|[2609.21392](http://arxiv.org/abs/2609.21392)|null|
 |**2026-09-18**|**SG-Mamba: Sparse Graph-Guided Mamba for Audio-Visual Speech Enhancement**|Guo-Ruei Tseng et.al.|[2609.18009](http://arxiv.org/abs/2609.18009)|null|
 |**2026-09-18**|**The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation**|Yichen Liu et.al.|[2609.02367](http://arxiv.org/abs/2609.02367)|null|
@@ -2348,5 +2353,5 @@
 |**2022-03-31**|**Audio-Visual Speech Codecs: Rethinking Audio-Visual Speech Enhancement by Re-Synthesis**|Karren Yang et.al.|[2203.17263](http://arxiv.org/abs/2203.17263)|null|
 |**2022-03-30**|**The Sound of Bounding-Boxes**|Takashi Oya et.al.|[2203.15991](http://arxiv.org/abs/2203.15991)|null|
 
-<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261222>back to top</a>)</p>
 
