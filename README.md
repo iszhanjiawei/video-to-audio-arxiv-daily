@@ -115,6 +115,9 @@
 |---|---|---|---|---|
 |**2026-12-21**|**DragAV: Motion-Controllable Joint Audio-Video Generation**|Guangzhao Li et.al.|[2612.34078](http://arxiv.org/abs/2612.34078)|null|
 |**2026-12-21**|**Omni-CoWork: From Collaborative Audio-Visual Discussions to Workspace Edits**|Hongcheng Liu et.al.|[2612.33997](http://arxiv.org/abs/2612.33997)|null|
+|**2026-12-21**|**OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild**|Zhongrui Gui et.al.|[2612.35372](http://arxiv.org/abs/2612.35372)|null|
+|**2026-12-21**|**Lip and speech synchronization using supervised contrastive learning and cross-modal attention**|Munender Varshney et.al.|[2612.34545](http://arxiv.org/abs/2612.34545)|null|
+|**2026-12-21**|**EXIST: Explicit-Guided Spatiotemporal Supervision for EEG Emotion Recognition**|Mingzhi Wang et.al.|[2612.34412](http://arxiv.org/abs/2612.34412)|null|
 |**2026-12-20**|**Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs**|Hugo Malard et.al.|[2612.33695](http://arxiv.org/abs/2612.33695)|null|
 |**2026-12-20**|**DINOv3.AVS: Aligning then Adapting DINOv3 with Modality-Customized Experts for Audio-Visual Segmentation**|Miao Zhang et.al.|[2612.33359](http://arxiv.org/abs/2612.33359)|null|
 |**2026-12-19**|**SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models**|Tianyu Xie et.al.|[2603.16859](http://arxiv.org/abs/2603.16859)|null|
