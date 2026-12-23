@@ -113,11 +113,21 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-22**|**TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion**|Chao Zhou et.al.|[2609.01277](http://arxiv.org/abs/2609.01277)|null|
+|**2026-12-22**|**CAD: Conflict-Aware Decoding to Mitigate Cross-Modal Hallucinations in Omnimodal Large Language Models**|Yuchen Deng et.al.|[2609.04247](http://arxiv.org/abs/2609.04247)|null|
+|**2026-12-22**|**FATE: Frame-Level Audio-Visual Temporal Embedding**|Kaisi Guan et.al.|[2608.01310](http://arxiv.org/abs/2608.01310)|null|
+|**2026-12-22**|**JointAVBench: A Benchmark for Joint Audio-Visual Reasoning Evaluation**|Jianghan Chao et.al.|[2512.12772](http://arxiv.org/abs/2512.12772)|null|
+|**2026-12-22**|**Multimodal Fusion via Self-Consistent Task-Gradient Fields**|Jiayu Xiong et.al.|[2410.15475](http://arxiv.org/abs/2410.15475)|null|
+|**2026-12-22**|**Bandera: A Cascaded Multimodal Full-Duplex System with Audio-Visual Turn-Taking**|Zeyuan Yang et.al.|[2612.37717](http://arxiv.org/abs/2612.37717)|null|
+|**2026-12-22**|**Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent**|Qize Yu et.al.|[2612.36607](http://arxiv.org/abs/2612.36607)|null|
+|**2026-12-22**|**OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning**|Naiming Liu et.al.|[2612.36580](http://arxiv.org/abs/2612.36580)|null|
+|**2026-12-22**|**Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding**|Zhenghao Zhang et.al.|[2612.36346](http://arxiv.org/abs/2612.36346)|null|
 |**2026-12-21**|**DragAV: Motion-Controllable Joint Audio-Video Generation**|Guangzhao Li et.al.|[2612.34078](http://arxiv.org/abs/2612.34078)|null|
 |**2026-12-21**|**Omni-CoWork: From Collaborative Audio-Visual Discussions to Workspace Edits**|Hongcheng Liu et.al.|[2612.33997](http://arxiv.org/abs/2612.33997)|null|
 |**2026-12-21**|**OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild**|Zhongrui Gui et.al.|[2612.35372](http://arxiv.org/abs/2612.35372)|null|
 |**2026-12-21**|**Lip and speech synchronization using supervised contrastive learning and cross-modal attention**|Munender Varshney et.al.|[2612.34545](http://arxiv.org/abs/2612.34545)|null|
 |**2026-12-21**|**EXIST: Explicit-Guided Spatiotemporal Supervision for EEG Emotion Recognition**|Mingzhi Wang et.al.|[2612.34412](http://arxiv.org/abs/2612.34412)|null|
+|**2026-12-21**|**MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction**|Chang Nie et.al.|[2612.35593](http://arxiv.org/abs/2612.35593)|null|
 |**2026-12-20**|**Encode, Mix, then Read: An Adapted Token-Pruning Strategy for Encoder-Free Omnimodal LLMs**|Hugo Malard et.al.|[2612.33695](http://arxiv.org/abs/2612.33695)|null|
 |**2026-12-20**|**DINOv3.AVS: Aligning then Adapting DINOv3 with Modality-Customized Experts for Audio-Visual Segmentation**|Miao Zhang et.al.|[2612.33359](http://arxiv.org/abs/2612.33359)|null|
 |**2026-12-19**|**SocialOmni: Benchmarking Audio-Visual Social Interactivity in Omni Models**|Tianyu Xie et.al.|[2603.16859](http://arxiv.org/abs/2603.16859)|null|
@@ -131,7 +141,6 @@
 |**2026-12-17**|**SelFoley: Turning Audio-Conditioned Video-to-Audio Models into Text-Guided Source Selectors**|HaeJun Yoo et.al.|[2612.28992](http://arxiv.org/abs/2612.28992)|null|
 |**2026-12-17**|**Beyond Binary Selection: Fuzzy Granular Routing for Audio-Visual Test-Time Adaptation**|Yuanpeng He et.al.|[2612.28781](http://arxiv.org/abs/2612.28781)|null|
 |**2026-12-17**|**What Sounds Are Actually There? Source-Level Counterfactual Evaluation for Audio-Visual Editing Inventories**|HaeJun Yoo et.al.|[2612.28599](http://arxiv.org/abs/2612.28599)|null|
-|**2026-12-16**|**TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion Models**|Chao Zhou et.al.|[2609.01277](http://arxiv.org/abs/2609.01277)|null|
 |**2026-12-16**|**SoundReactor: Frame-level Streaming Video-to-Audio Generation**|Koichi Saito et.al.|[2510.02110](http://arxiv.org/abs/2510.02110)|null|
 |**2026-12-16**|**AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue**|Yijing Chen et.al.|[2612.11004](http://arxiv.org/abs/2612.11004)|null|
 |**2026-12-16**|**Spot, Spell, Score: Rule-Aligned Fine-Grained Figure Skating Assessment**|Han Hu et.al.|[2612.26562](http://arxiv.org/abs/2612.26562)|null|
@@ -384,7 +393,6 @@
 |**2026-10-06**|**CueRator: Agentic Search for Symbolic Rules to Adapt Frozen Multimodal Encoders**|Sunchan Park et.al.|[2610.07868](http://arxiv.org/abs/2610.07868)|null|
 |**2026-10-06**|**PVSync: A Unified Lip-Sync Expert for Timing and Articulation**|Kevin Stephen et.al.|[2610.09223](http://arxiv.org/abs/2610.09223)|null|
 |**2026-10-05**|**AVMeme Exam: A Multimodal Multilingual Multicultural Benchmark for LLMs' Contextual and Cultural Knowledge and Thinking**|Xilin Jiang et.al.|[2601.17645](http://arxiv.org/abs/2601.17645)|null|
-|**2026-10-04**|**FATE: Frame-Level Audio-Visual Temporal Embedding**|Kaisi Guan et.al.|[2608.01310](http://arxiv.org/abs/2608.01310)|null|
 |**2026-10-04**|**FoleyGenEx: Unified Video-to-Audio Generation with Multi-Modal Control, Temporal Alignment, and Semantic Precision**|Shiyao Wang et.al.|[2606.14049](http://arxiv.org/abs/2606.14049)|null|
 |**2026-10-04**|**Prism: Dynamic Sparse Attention for Native 2K Joint Video-Audio Generation Model Training**|Shuyuan Tu et.al.|[2610.05416](http://arxiv.org/abs/2610.05416)|null|
 |**2026-10-03**|**Strong Helps Weak: Directional Cross-Modal Alignment Transfer in Multi-modal LLMs**|Hoigi Seo et.al.|[2610.04580](http://arxiv.org/abs/2610.04580)|null|
@@ -493,7 +501,6 @@
 |**2026-08-28**|**Encore: Infinite Audio-Video Generation with Adaptive Signal Routing**|Shaohua Pan et.al.|[2609.04249](http://arxiv.org/abs/2609.04249)|null|
 |**2026-08-28**|**Don't Let the Video Speak: Audio-Contrastive Preference Optimization for Audio-Visual Language Models**|Ami Baid et.al.|[2604.14129](http://arxiv.org/abs/2604.14129)|null|
 |**2026-08-27**|**Mitigating Strong-Modality Collapse in Multimodal Learning via Inverted Asymmetric Fusion**|Mary Ogbuka Kenneth et.al.|[2608.26879](http://arxiv.org/abs/2608.26879)|null|
-|**2026-08-26**|**CAD: Conflict-Aware Decoding to Mitigate Cross-Modal Hallucinations in Omnimodal Large Language Models**|Yuchen Deng et.al.|[2609.04247](http://arxiv.org/abs/2609.04247)|null|
 |**2026-08-26**|**Asymmetric Cross-Modal Fine-Grained Visual Categorization: ACF-Net and the BirdPro Benchmark**|Bohan Deng et.al.|[2608.25520](http://arxiv.org/abs/2608.25520)|null|
 |**2026-08-26**|**Attention-Guided Reliability Scaling for Contrastive Decoding in Robust Audio-Visual Speech Recognition**|YoungChae Kim et.al.|[2608.26213](http://arxiv.org/abs/2608.26213)|null|
 |**2026-08-26**|**AdaptiveEmbed: Sample-Adaptive Multi-Vector Representation for Multimodal Retrieval**|Xinze Liu et.al.|[2608.25412](http://arxiv.org/abs/2608.25412)|null|
@@ -690,7 +697,6 @@
 |**2026-05-30**|**V-LynX: Token Interface Alignment for Video+X LLMs**|Jungin Park et.al.|[2606.00508](http://arxiv.org/abs/2606.00508)|null|
 |**2026-05-29**|**TokTalk: Expressive Real-time Facial Animation from Audio-LLM Tokens**|Qingcheng Zhao et.al.|[2605.31294](http://arxiv.org/abs/2605.31294)|null|
 |**2026-05-29**|**SpongeBob: Sync-Aware Harmonious Audio-Visual Generative Editing**|Sen Liang et.al.|[2605.25193](http://arxiv.org/abs/2605.25193)|null|
-|**2026-05-29**|**Multimodal Fusion via Self-Consistent Task-Gradient Fields**|Jiayu Xiong et.al.|[2410.15475](http://arxiv.org/abs/2410.15475)|null|
 |**2026-05-28**|**Benchmarking Single-Factor Physical Video-to-Audio Generation**|Tingle Li et.al.|[2605.30339](http://arxiv.org/abs/2605.30339)|null|
 |**2026-05-28**|**Native Audio-Visual Alignment for Generation**|Longbin Ji et.al.|[2605.30073](http://arxiv.org/abs/2605.30073)|null|
 |**2026-05-28**|**DeepFake Forensics AI: A Multi-Modal Detection and Blockchain-Anchored Evidence Management Platform**|Naisha Minnah et.al.|[2605.29353](http://arxiv.org/abs/2605.29353)|null|
@@ -724,7 +730,6 @@
 |**2026-05-15**|**JAM-Flow: Joint Audio-Motion Synthesis with Flow Matching**|Mingi Kwon et.al.|[2506.23552](http://arxiv.org/abs/2506.23552)|null|
 |**2026-05-14**|**Sound Sparks Motion: Audio and Text Tuning for Video Editing**|AmirHossein Naghi Razlighi et.al.|[2605.15307](http://arxiv.org/abs/2605.15307)|null|
 |**2026-05-14**|**XFP: Quality-Targeted Adaptive Codebook Quantization with Sparse Outlier Separation for LLM Inference**|Thomas Witt et.al.|[2605.14844](http://arxiv.org/abs/2605.14844)|null|
-|**2026-05-14**|**JointAVBench: A Benchmark for Joint Audio-Visual Reasoning Evaluation**|Jianghan Chao et.al.|[2512.12772](http://arxiv.org/abs/2512.12772)|null|
 |**2026-05-14**|**AuralSAM2: Enabling SAM2 Hear Through Pyramid Audio-Visual Feature Prompting**|Yuyuan Liu et.al.|[2506.01015](http://arxiv.org/abs/2506.01015)|null|
 |**2026-05-13**|**When Vision Speaks for Sound**|Xiaofei Wen et.al.|[2605.16403](http://arxiv.org/abs/2605.16403)|null|
 |**2026-05-13**|**Boosting Omni-Modal Language Models: Staged Post-Training with Visually Debiased Evaluation**|Che Liu et.al.|[2605.12034](http://arxiv.org/abs/2605.12034)|null|
