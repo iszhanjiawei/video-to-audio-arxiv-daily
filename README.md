@@ -113,6 +113,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-23**|**KwaiMuse Technical Report**|Boheng Zhang et.al.|[2612.19171](http://arxiv.org/abs/2612.19171)|null|
+|**2026-12-23**|**OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild**|Zhongrui Gui et.al.|[2612.35372](http://arxiv.org/abs/2612.35372)|null|
+|**2026-12-23**|**Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools**|Jungmyung Wi et.al.|[2612.39366](http://arxiv.org/abs/2612.39366)|null|
+|**2026-12-23**|**Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate**|Guanxu Chen et.al.|[2612.39353](http://arxiv.org/abs/2612.39353)|null|
+|**2026-12-23**|**Imagining: Text-Only Training for Streaming Omni-Modal Interaction**|Haolin He et.al.|[2612.38500](http://arxiv.org/abs/2612.38500)|null|
+|**2026-12-23**|**XGC-AVQA: A Mixed-Source Benchmark and Semantic-Prior-Based Modeling for No-Reference Audio-Visual Quality Assessment**|Chenyang Zhang et.al.|[2612.38220](http://arxiv.org/abs/2612.38220)|null|
+|**2026-12-23**|**AnyCap: Omni-Modal Captioning with Instruction Alignment**|Yiming Ren et.al.|[2507.12841](http://arxiv.org/abs/2507.12841)|null|
 |**2026-12-22**|**TimeSteer: Inference-Time Speech Scheduling in Joint Audio-Visual Diffusion**|Chao Zhou et.al.|[2609.01277](http://arxiv.org/abs/2609.01277)|null|
 |**2026-12-22**|**CAD: Conflict-Aware Decoding to Mitigate Cross-Modal Hallucinations in Omnimodal Large Language Models**|Yuchen Deng et.al.|[2609.04247](http://arxiv.org/abs/2609.04247)|null|
 |**2026-12-22**|**FATE: Frame-Level Audio-Visual Temporal Embedding**|Kaisi Guan et.al.|[2608.01310](http://arxiv.org/abs/2608.01310)|null|
@@ -122,9 +129,9 @@
 |**2026-12-22**|**Skydive-Neo: An Open-Source Native Full-Duplex Voice Computer-Use Agent**|Qize Yu et.al.|[2612.36607](http://arxiv.org/abs/2612.36607)|null|
 |**2026-12-22**|**OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning**|Naiming Liu et.al.|[2612.36580](http://arxiv.org/abs/2612.36580)|null|
 |**2026-12-22**|**Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding**|Zhenghao Zhang et.al.|[2612.36346](http://arxiv.org/abs/2612.36346)|null|
+|**2026-12-22**|**Learning Embodied Spatial Hearing in Physically Faithful Acoustic Worlds**|Zhiqi Ai et.al.|[2612.38003](http://arxiv.org/abs/2612.38003)|null|
 |**2026-12-21**|**DragAV: Motion-Controllable Joint Audio-Video Generation**|Guangzhao Li et.al.|[2612.34078](http://arxiv.org/abs/2612.34078)|null|
 |**2026-12-21**|**Omni-CoWork: From Collaborative Audio-Visual Discussions to Workspace Edits**|Hongcheng Liu et.al.|[2612.33997](http://arxiv.org/abs/2612.33997)|null|
-|**2026-12-21**|**OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild**|Zhongrui Gui et.al.|[2612.35372](http://arxiv.org/abs/2612.35372)|null|
 |**2026-12-21**|**Lip and speech synchronization using supervised contrastive learning and cross-modal attention**|Munender Varshney et.al.|[2612.34545](http://arxiv.org/abs/2612.34545)|null|
 |**2026-12-21**|**EXIST: Explicit-Guided Spatiotemporal Supervision for EEG Emotion Recognition**|Mingzhi Wang et.al.|[2612.34412](http://arxiv.org/abs/2612.34412)|null|
 |**2026-12-21**|**MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction**|Chang Nie et.al.|[2612.35593](http://arxiv.org/abs/2612.35593)|null|
@@ -165,7 +172,6 @@
 |**2026-12-09**|**FortisAVQA and MAVEN: a Benchmark Dataset and Debiasing Framework for Robust Multimodal Reasoning**|Jie Ma et.al.|[2504.00487](http://arxiv.org/abs/2504.00487)|null|
 |**2026-12-09**|**WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales**|Junjie Zhou et.al.|[2612.15097](http://arxiv.org/abs/2612.15097)|null|
 |**2026-12-09**|**DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks**|Aryan Vijay Bhosale et.al.|[2612.14354](http://arxiv.org/abs/2612.14354)|null|
-|**2026-12-09**|**KwaiMuse Technical Report**|Boheng Zhang et.al.|[2612.19171](http://arxiv.org/abs/2612.19171)|null|
 |**2026-12-08**|**UltraDub: Towards Authentic Dubbing by Unifying Visually-Steered Flow Learning and Trajectory Guidance**|Gaoxiang Cong et.al.|[2610.05932](http://arxiv.org/abs/2610.05932)|null|
 |**2026-12-08**|**Sound tracks of government-released videos of unidentified anomalous phenomena reveal how the videos were recorded, copied, and processed**|Jacob Haqq-Misra et.al.|[2612.13663](http://arxiv.org/abs/2612.13663)|null|
 |**2026-12-08**|**Beyond Intelligibility: Minute-Long Lip-to-Speech**|Hayata Yuasa et.al.|[2612.12748](http://arxiv.org/abs/2612.12748)|null|
