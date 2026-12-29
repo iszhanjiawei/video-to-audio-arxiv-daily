@@ -113,7 +113,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-28**|**Visual Representation Matters: Exploiting Temporal Differences in Video-to-Audio Generation**|Zehua Chen et.al.|[2608.04902](http://arxiv.org/abs/2608.04902)|null|
+|**2026-12-28**|**Multi-Modal Scene Graph with Kolmogorov-Arnold Experts for Audio-Visual Question Answering**|Mengshi Qi et.al.|[2511.23304](http://arxiv.org/abs/2511.23304)|null|
+|**2026-12-28**|**OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL**|Kai Cheng et.al.|[2612.40984](http://arxiv.org/abs/2612.40984)|null|
+|**2026-12-28**|**Hearing Where It Is Seen: Training-free Joint Generation of 360-degree Video and Object-level Spatial Audio for Virtual Reality**|Minjae Kim et.al.|[2612.44450](http://arxiv.org/abs/2612.44450)|null|
+|**2026-12-28**|**Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention**|Jun-Chuan Chiew et.al.|[2612.44220](http://arxiv.org/abs/2612.44220)|null|
+|**2026-12-28**|**ELVA: Encoder-free Language-Vision-Audio Model for Unified Multimodal Understanding**|Longteng Guo et.al.|[2503.18422](http://arxiv.org/abs/2503.18422)|null|
+|**2026-12-27**|**OmniPack: Unified Token Compression for Efficient Omni-modal Large Language Models**|Wanshun Su et.al.|[2608.03812](http://arxiv.org/abs/2608.03812)|null|
 |**2026-12-27**|**HelixWorld: A Real-time Interactive Audio-Visual World Model**|Lei Ke et.al.|[2609.38123](http://arxiv.org/abs/2609.38123)|null|
+|**2026-12-25**|**Blocking Visual Shortcuts in Audio-Video Generation by Counterfactual Intervention**|Jian Xu et.al.|[2609.22361](http://arxiv.org/abs/2609.22361)|null|
 |**2026-12-25**|**From Senses to Decisions: The Information Flow of Auditory and Visual Perception in Multimodal LLMs**|Wish Suharitdamrong et.al.|[2606.10147](http://arxiv.org/abs/2606.10147)|null|
 |**2026-12-24**|**CueRator: Discovering and Learning Adaptive Decision Rules for Open-Vocabulary Audio-Visual Event Localization**|Sunchan Park et.al.|[2610.07868](http://arxiv.org/abs/2610.07868)|null|
 |**2026-12-24**|**Structured Stateful Relational Scripts with a High-Quality Dataset for Multi-Shot Audio-Visual Video Generation**|Chen Zhao et.al.|[2610.15512](http://arxiv.org/abs/2610.15512)|null|
@@ -121,7 +129,6 @@
 |**2026-12-24**|**Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents**|Weisong Liu et.al.|[2611.31891](http://arxiv.org/abs/2611.31891)|null|
 |**2026-12-24**|**Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding**|Zhenghao Zhang et.al.|[2612.36346](http://arxiv.org/abs/2612.36346)|null|
 |**2026-12-24**|**XGC-AVQA: A Mixed-Source Benchmark and Semantic-Prior-Based Modeling for No-Reference Audio-Visual Quality Assessment**|Chenyang Zhang et.al.|[2612.38220](http://arxiv.org/abs/2612.38220)|null|
-|**2026-12-24**|**OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL**|Hongyi Fu et.al.|[2612.40984](http://arxiv.org/abs/2612.40984)|null|
 |**2026-12-24**|**RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction**|Wang Xiang et.al.|[2612.40614](http://arxiv.org/abs/2612.40614)|null|
 |**2026-12-24**|**HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services**|NAVER CLOUD HyperCLOVA X Team et.al.|[2612.43893](http://arxiv.org/abs/2612.43893)|null|
 |**2026-12-23**|**KwaiMuse Technical Report**|Boheng Zhang et.al.|[2612.19171](http://arxiv.org/abs/2612.19171)|null|
@@ -454,7 +461,6 @@
 |**2026-09-23**|**Passing: An Endless Journey through Reconstructed Spacetime with AI-Generated Sound**|Akira Takahashi et.al.|[2609.27489](http://arxiv.org/abs/2609.27489)|null|
 |**2026-09-23**|**OmniEcho: Audio-Visual Spatial Understanding for Omni-Modal Embodied Agents**|Ruixun Liu et.al.|[2609.23407](http://arxiv.org/abs/2609.23407)|null|
 |**2026-09-23**|**Realtime-Venus: A full-duplex interaction system with asynchronous delegation**|Ant Group et.al.|[2609.13814](http://arxiv.org/abs/2609.13814)|null|
-|**2026-09-23**|**Intervention, Not Shared Latents: Blocking Visual Shortcuts in Audio-Video Generation**|Jian Xu et.al.|[2609.22361](http://arxiv.org/abs/2609.22361)|null|
 |**2026-09-22**|**OmniFysics-Nano-V2 Technical Report: Understanding the Physical World Across Modalities**|Yizhou Liu et.al.|[2609.25738](http://arxiv.org/abs/2609.25738)|null|
 |**2026-09-22**|**Compositional Failure in Audio-Visual LLMs: Late-Layer Prior Dominance Under Cross-modal Conflict**|Adarsh Sudheer et.al.|[2608.27785](http://arxiv.org/abs/2608.27785)|null|
 |**2026-09-22**|**Unified Multimodal Uncertain Inference**|Dengjia Zhang et.al.|[2604.08701](http://arxiv.org/abs/2604.08701)|null|
@@ -550,7 +556,6 @@
 |**2026-08-10**|**Listen, See and Track: Spatio-Temporal Audio-Visual Sound Event Reasoning for Omni-Modal Language Models**|Zhi Zeng et.al.|[2608.09435](http://arxiv.org/abs/2608.09435)|null|
 |**2026-08-10**|**DAVE: A Decoupled Audio-Visual Enhancement Framework for Real-World Speech Separation**|Wei Zhou et.al.|[2608.09288](http://arxiv.org/abs/2608.09288)|null|
 |**2026-08-10**|**Omni2LoRA: Coherence-Preserving Parametric Memory for Efficient Omni Language Models**|Puneet Mathur et.al.|[2608.09227](http://arxiv.org/abs/2608.09227)|null|
-|**2026-08-10**|**Multi-Modal Scene Graph with Kolmogorov-Arnold Experts for Audio-Visual Question Answering**|Zijian Fu et.al.|[2511.23304](http://arxiv.org/abs/2511.23304)|null|
 |**2026-08-09**|**From Speech to Interaction: Analyzing Multimodal Systems in Cocktail-Party Scenarios**|Thai-Binh Nguyen et.al.|[2608.08510](http://arxiv.org/abs/2608.08510)|null|
 |**2026-08-08**|**SAMOT: State-Aware Step Modulation and Optimal Transport Matching for Audio-Visual Instance Segmentation**|Kai Peng et.al.|[2608.08147](http://arxiv.org/abs/2608.08147)|null|
 |**2026-08-08**|**SCoPE: Training-Free Audio-Visual Event Perception via Sparse Cross-Modal Prior Exchange**|Jaemo Jeong et.al.|[2608.07923](http://arxiv.org/abs/2608.07923)|null|
@@ -564,10 +569,8 @@
 |**2026-08-06**|**StreamArena: Toward Continuous, Interactive, and Long-Horizon Agentic Streaming Video Understanding**|Xichen Zhang et.al.|[2608.05703](http://arxiv.org/abs/2608.05703)|null|
 |**2026-08-06**|**PromptShield Home: Ambient Multimodal Prompt Injection Defense for Smart-Home Agents**|He Zhang et.al.|[2608.05495](http://arxiv.org/abs/2608.05495)|null|
 |**2026-08-06**|**Objects as Audio-Visual Modal Sound Fields**|Zisen Shao et.al.|[2608.05145](http://arxiv.org/abs/2608.05145)|null|
-|**2026-08-05**|**Visual Representation Matters: Exploiting Temporal Differences in Video-to-Audio Generation**|Zehua Chen et.al.|[2608.04902](http://arxiv.org/abs/2608.04902)|null|
 |**2026-08-05**|**EmpaAva: An Open-source Agentic 3D-Avatar Empathetic Live Chatbot**|Jie Yang et.al.|[2608.04709](http://arxiv.org/abs/2608.04709)|null|
 |**2026-08-05**|**Reading Less While Writing: A Closed-Form Bandwidth Dial for Streaming Multimodal Decoders**|Yasir Mehmood et.al.|[2609.20845](http://arxiv.org/abs/2609.20845)|null|
-|**2026-08-04**|**OmniPack: Unified Token Compression for Efficient Omni-modal Large Language Models**|Wanshun Su et.al.|[2608.03812](http://arxiv.org/abs/2608.03812)|null|
 |**2026-08-04**|**Hear to See: Discerning Stateful Listening for Audio-Visual Instance Segmentation**|Leiye Liu et.al.|[2608.03264](http://arxiv.org/abs/2608.03264)|null|
 |**2026-08-04**|**Geometric Cross-Modal Token Selection for Latency-Constrained Multimodal Token Communication**|Joohyuk Park et.al.|[2608.03141](http://arxiv.org/abs/2608.03141)|null|
 |**2026-08-04**|**Audio-Visual World Models: Learning Physically Grounded Multisensory Dynamics**|Jiahua Wang et.al.|[2512.00883](http://arxiv.org/abs/2512.00883)|null|
