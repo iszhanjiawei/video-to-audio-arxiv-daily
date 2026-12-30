@@ -1,4 +1,4 @@
-## Updated on 2026.12.29
+## Updated on 2026.12.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -107,18 +107,23 @@
 |**2016-12-24**|**Practical Tera-scale Walsh-Hadamard Transform**|Yi Lu et.al.|[1607.01039](http://arxiv.org/abs/1607.01039)|null|
 |**2007-03-14**|**Wavelets on Irregular Grids with Arbitrary Dilation Matrices, and Frames Atoms for L^2(R^d)**|Akram Aldroubi et.al.|[math/0703438](http://arxiv.org/abs/math/0703438)|null|
 
-<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
 
 ## video-to-audio Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services**|NAVER CLOUD HyperCLOVA X Team et.al.|[2612.43893](http://arxiv.org/abs/2612.43893)|null|
+|**2026-12-29**|**Don't Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval**|Andrei Radu et.al.|[2612.46634](http://arxiv.org/abs/2612.46634)|null|
+|**2026-12-29**|**VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout**|Kuang Wang et.al.|[2612.46430](http://arxiv.org/abs/2612.46430)|null|
+|**2026-12-29**|**From Pixels to Sounds -- Towards Native Omni-Modal Understanding**|Ningning Wang et.al.|[2612.46057](http://arxiv.org/abs/2612.46057)|null|
 |**2026-12-28**|**Visual Representation Matters: Exploiting Temporal Differences in Video-to-Audio Generation**|Zehua Chen et.al.|[2608.04902](http://arxiv.org/abs/2608.04902)|null|
 |**2026-12-28**|**Multi-Modal Scene Graph with Kolmogorov-Arnold Experts for Audio-Visual Question Answering**|Mengshi Qi et.al.|[2511.23304](http://arxiv.org/abs/2511.23304)|null|
 |**2026-12-28**|**OneCritic: Unified Video Generation Evaluation via Self-Evolving Harnesses and Verifiable RL**|Kai Cheng et.al.|[2612.40984](http://arxiv.org/abs/2612.40984)|null|
 |**2026-12-28**|**Hearing Where It Is Seen: Training-free Joint Generation of 360-degree Video and Object-level Spatial Audio for Virtual Reality**|Minjae Kim et.al.|[2612.44450](http://arxiv.org/abs/2612.44450)|null|
 |**2026-12-28**|**Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention**|Jun-Chuan Chiew et.al.|[2612.44220](http://arxiv.org/abs/2612.44220)|null|
 |**2026-12-28**|**ELVA: Encoder-free Language-Vision-Audio Model for Unified Multimodal Understanding**|Longteng Guo et.al.|[2503.18422](http://arxiv.org/abs/2503.18422)|null|
+|**2026-12-28**|**Connecting Sight and Sound: Benchmarking Audio-Visual Scene Graph Generation**|Yuanqing Wang et.al.|[2612.45514](http://arxiv.org/abs/2612.45514)|null|
 |**2026-12-27**|**OmniPack: Unified Token Compression for Efficient Omni-modal Large Language Models**|Wanshun Su et.al.|[2608.03812](http://arxiv.org/abs/2608.03812)|null|
 |**2026-12-27**|**HelixWorld: A Real-time Interactive Audio-Visual World Model**|Lei Ke et.al.|[2609.38123](http://arxiv.org/abs/2609.38123)|null|
 |**2026-12-25**|**Blocking Visual Shortcuts in Audio-Video Generation by Counterfactual Intervention**|Jian Xu et.al.|[2609.22361](http://arxiv.org/abs/2609.22361)|null|
@@ -130,7 +135,6 @@
 |**2026-12-24**|**Sound Follows Contact: Streaming Audio-Visual Generation with Contact-Aware State Grounding**|Zhenghao Zhang et.al.|[2612.36346](http://arxiv.org/abs/2612.36346)|null|
 |**2026-12-24**|**XGC-AVQA: A Mixed-Source Benchmark and Semantic-Prior-Based Modeling for No-Reference Audio-Visual Quality Assessment**|Chenyang Zhang et.al.|[2612.38220](http://arxiv.org/abs/2612.38220)|null|
 |**2026-12-24**|**RoboHEARD: An Audio-Visual Dataset for Multi-Speaker Speech Recognition in Real-World Human-Robot Interaction**|Wang Xiang et.al.|[2612.40614](http://arxiv.org/abs/2612.40614)|null|
-|**2026-12-24**|**HyperCLOVA X Omni: Orchestrating Helpful and Reliable Agents for Real-World Services**|NAVER CLOUD HyperCLOVA X Team et.al.|[2612.43893](http://arxiv.org/abs/2612.43893)|null|
 |**2026-12-23**|**KwaiMuse Technical Report**|Boheng Zhang et.al.|[2612.19171](http://arxiv.org/abs/2612.19171)|null|
 |**2026-12-23**|**OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild**|Zhongrui Gui et.al.|[2612.35372](http://arxiv.org/abs/2612.35372)|null|
 |**2026-12-23**|**Benchmarking Tool-Grounded Intent Classification of Multimodal Agents with Everyday Requests and Twin Tools**|Jungmyung Wi et.al.|[2612.39366](http://arxiv.org/abs/2612.39366)|null|
@@ -2373,5 +2377,5 @@
 |**2022-03-31**|**Audio-Visual Speech Codecs: Rethinking Audio-Visual Speech Enhancement by Re-Synthesis**|Karren Yang et.al.|[2203.17263](http://arxiv.org/abs/2203.17263)|null|
 |**2022-03-30**|**The Sound of Bounding-Boxes**|Takashi Oya et.al.|[2203.15991](http://arxiv.org/abs/2203.15991)|null|
 
-<p align=right>(<a href=#updated-on-20261229>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261230>back to top</a>)</p>
 
