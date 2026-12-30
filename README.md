@@ -15,6 +15,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-29**|**Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis**|Yifan Hu et.al.|[2607.24430](http://arxiv.org/abs/2607.24430)|null|
 |**2026-12-15**|**HAVABench: A Fine-Grained Benchmark for Human-Centric Joint Audio-Video Generation**|Zijin Zhou et.al.|[2612.24081](http://arxiv.org/abs/2612.24081)|null|
 |**2026-12-09**|**Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming**|Jintao Zhang et.al.|[2612.05429](http://arxiv.org/abs/2612.05429)|null|
 |**2026-12-09**|**Beyond the Homogeneity Wall: A System-Level Perspective on Emerging Accelerators for Heterogeneous Agent Serving Clusters**|Haoran Wu et.al.|[2612.15798](http://arxiv.org/abs/2612.15798)|null|
@@ -28,7 +29,6 @@
 |**2026-09-12**|**A Low-Latency Interactive System for Real-Time Video Understanding Based on VLMs**|Punan Dai et.al.|[2609.13986](http://arxiv.org/abs/2609.13986)|null|
 |**2026-08-27**|**SETU: An Agentic Ecosystem for Multilingual, Persona-Aware Communication Coaching**|Jonnalagadda Maruthi Tejas et.al.|[2608.27524](http://arxiv.org/abs/2608.27524)|null|
 |**2026-08-16**|**CineDub: Scaling End-to-End Video Dubbing to Multi-Speaker Dialogues with Coherent Sound Effects**|Yusheng Dai et.al.|[2608.15734](http://arxiv.org/abs/2608.15734)|null|
-|**2026-07-27**|**Let Me Look at You: Advanced Facial Expression Modeling for Conversational Speech Synthesis**|Yifan Hu et.al.|[2607.24430](http://arxiv.org/abs/2607.24430)|null|
 |**2026-06-30**|**Talking Surveys: How Photorealistic Embodied Conversational Agents Shape Response Quality, Engagement, and Satisfaction**|Matus Krajcovic et.al.|[2508.02376](http://arxiv.org/abs/2508.02376)|null|
 |**2026-06-25**|**A Systematic Survey of Semantic Role Labeling in the Era of Pretrained Language Models**|Huiyao Chen et.al.|[2502.08660](http://arxiv.org/abs/2502.08660)|null|
 |**2026-04-26**|**Hallo-Live: Real-Time Streaming Joint Audio-Video Avatar Generation with Asynchronous Dual-Stream and Human-Centric Preference Distillation**|Chunyu Li et.al.|[2604.23632](http://arxiv.org/abs/2604.23632)|null|
