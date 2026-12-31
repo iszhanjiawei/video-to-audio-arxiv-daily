@@ -113,6 +113,13 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Towards Omnimodal Expressions and Reasoning in Referring Audio-Visual Segmentation**|Kaining Ying et.al.|[2507.22886](http://arxiv.org/abs/2507.22886)|null|
+|**2026-12-30**|**Omni Agents' Last Exam**|Jiahao Wang et.al.|[2612.48994](http://arxiv.org/abs/2612.48994)|null|
+|**2026-12-30**|**SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays**|Danielle Yaffe et.al.|[2612.48919](http://arxiv.org/abs/2612.48919)|null|
+|**2026-12-30**|**CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation**|Minghong Cai et.al.|[2612.48799](http://arxiv.org/abs/2612.48799)|null|
+|**2026-12-30**|**ProCal-Omni: Zero-Eviction Calibration for Duration-Driven Modality Starvation in Audio-Visual LLMs**|Zhiruo Zhou et.al.|[2612.48325](http://arxiv.org/abs/2612.48325)|null|
+|**2026-12-30**|**Precise Measurement of Real-Time Video Conferencing User Experience with Only Volumetric Characteristics**|Rushi Jayeshkumar Babaria et.al.|[2612.47700](http://arxiv.org/abs/2612.47700)|null|
+|**2026-12-30**|**The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training**|Di Yin et.al.|[2612.47699](http://arxiv.org/abs/2612.47699)|null|
 |**2026-12-29**|**HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services**|NAVER CLOUD HyperCLOVA X Team et.al.|[2612.43893](http://arxiv.org/abs/2612.43893)|null|
 |**2026-12-29**|**Don't Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval**|Andrei Radu et.al.|[2612.46634](http://arxiv.org/abs/2612.46634)|null|
 |**2026-12-29**|**VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout**|Kuang Wang et.al.|[2612.46430](http://arxiv.org/abs/2612.46430)|null|
@@ -1248,7 +1255,6 @@
 |**2025-08-03**|**More than Memes: A Multimodal Topic Modeling Approach to Conspiracy Theories on Telegram**|Elisabeth Steffen et.al.|[2410.08642](http://arxiv.org/abs/2410.08642)|null|
 |**2025-08-01**|**Multi-Agent Game Generation and Evaluation via Audio-Visual Recordings**|Alexia Jolicoeur-Martineau et.al.|[2508.00632](http://arxiv.org/abs/2508.00632)|null|
 |**2025-07-31**|**Learning Personalised Human Internal Cognition from External Expressive Behaviours for Real Personality Recognition**|Xiangyu Kong et.al.|[2508.00205](http://arxiv.org/abs/2508.00205)|null|
-|**2025-07-31**|**Towards Omnimodal Expressions and Reasoning in Referring Audio-Visual Segmentation**|Kaining Ying et.al.|[2507.22886](http://arxiv.org/abs/2507.22886)|null|
 |**2025-07-31**|**Multi-Input Multi-Output Target-Speaker Voice Activity Detection For Unified, Flexible, and Robust Audio-Visual Speaker Diarization**|Ming Cheng et.al.|[2401.08052](http://arxiv.org/abs/2401.08052)|null|
 |**2025-07-30**|**HOLA: Enhancing Audio-visual Deepfake Detection via Hierarchical Contextual Aggregations and Efficient Pre-training**|Xuecheng Wu et.al.|[2507.22781](http://arxiv.org/abs/2507.22781)|null|
 |**2025-07-30**|**Traits Run Deep: Enhancing Personality Assessment via Psychology-Guided LLM Representations and Multimodal Apparent Behaviors**|Jia Li et.al.|[2507.22367](http://arxiv.org/abs/2507.22367)|null|
