@@ -114,6 +114,8 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-31**|**Beyond One-Sided Likelihoods: Multimodal Conditional Typicality Flows for Causal One-Class Audio-Visual Forensics**|Chao Chen et.al.|[2612.09929](http://arxiv.org/abs/2612.09929)|null|
+|**2026-12-31**|**Who Gets to Interrupt? A Measured-Latency Diagnostic Study of Simulated Audio-Visual Manipulation**|Shengzhe Fan et.al.|[2612.49881](http://arxiv.org/abs/2612.49881)|null|
 |**2026-12-30**|**Towards Omnimodal Expressions and Reasoning in Referring Audio-Visual Segmentation**|Kaining Ying et.al.|[2507.22886](http://arxiv.org/abs/2507.22886)|null|
 |**2026-12-30**|**Omni Agents' Last Exam**|Jiahao Wang et.al.|[2612.48994](http://arxiv.org/abs/2612.48994)|null|
 |**2026-12-30**|**SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays**|Danielle Yaffe et.al.|[2612.48919](http://arxiv.org/abs/2612.48919)|null|
@@ -215,7 +217,6 @@
 |**2026-12-07**|**Which Sounds Should Be Seen? Class-Conditional Audio-Visual Pre-Screening for Speech and Music Models**|Ziyang Chen et.al.|[2612.10622](http://arxiv.org/abs/2612.10622)|null|
 |**2026-12-07**|**ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration**|Keda Tao et.al.|[2612.10424](http://arxiv.org/abs/2612.10424)|null|
 |**2026-12-06**|**Deferred Audio Pruning with Local Audio-Visual Dynamics for Omni-Modal Token Compression**|Kyeongyoon Lee et.al.|[2608.08794](http://arxiv.org/abs/2608.08794)|null|
-|**2026-12-06**|**Beyond One-Sided Likelihoods: Multimodal Conditional Typicality Flows for Causal One-Class Audio-Visual Forensics**|Chao Chen et.al.|[2612.09929](http://arxiv.org/abs/2612.09929)|null|
 |**2026-12-06**|**Omni2Vec: From Omni-Modal Language Models to Unified Embeddings**|Xuan Lu et.al.|[2612.09747](http://arxiv.org/abs/2612.09747)|null|
 |**2026-12-06**|**RoomSFX: Compositional Video-to-Audio Generation with Vision-Grounded Room Impulse Responses and Editable Stems**|Hyeonwoo Park et.al.|[2612.09564](http://arxiv.org/abs/2612.09564)|null|
 |**2026-12-06**|**Extreme Omnimodal Video Token Reduction via State-Space Scanning**|Kyeongyoon Lee et.al.|[2612.19130](http://arxiv.org/abs/2612.19130)|null|
